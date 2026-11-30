@@ -1,6 +1,6 @@
-# 中焯行情接口开发指南（tztapi-agent）
+# 中焯行情接口开发指南（quotes-agent）
 
-适用于在 GXQuotes 中**新建行情接口、核对参数、修正响应解析**。Codex 或其他代码 Agent 只需当前仓库即可开始；已配置独立 `tztapi-agent` 时，可让它协助查证或验证，不是依赖。只需要调用现有方法查行情时，读 [gxquotes Skill](../../skill/SKILL.md)。
+适用于在 GXQuotes 中**新建行情接口、核对参数、修正响应解析**。Codex 或其他代码 Agent 只需当前仓库即可开始；已配置独立 `quotes-agent` 时，可让它协助查证或验证，不是依赖。只需要调用现有方法查行情时，读 [gxquotes Skill](../../skill/SKILL.md)。
 
 ## 从需求到交付
 
@@ -18,9 +18,9 @@
 
 > 在 GXQuotes 中新增中焯成交明细（Action 10003）的 Python 封装。先查接口清单，再从仓库内官方文档确认参数、返回字段和单位；沿用现有传输层与市场解析。先交付库函数和 mock 测试，不加 CLI。已有授权环境才做单标的小范围实测；否则报告哪些行为未实测。给出文档出处、测试命令和结果。
 
-## 可选：使用独立 tztapi-agent
+## 可选：使用独立 quotes-agent
 
-ZCode 已安装时可用 `/tztapi-agent <需求>`；Claude Code 已配置时可点名该子智能体。独立项目是[私有仓库](https://github.com/seuzxh/tztapi-agent)，有权限时可查其 [USAGE.md](https://github.com/seuzxh/tztapi-agent/blob/main/USAGE.md)。没有权限、没有安装或没有子智能体能力时，直接走上面的仓库内流程。
+ZCode 已安装时可用 `/quotes-agent <需求>`；Claude Code 已配置时可点名该子智能体。Skill 原名 `tztapi-agent`，现名 `quotes-agent`；升级时同步安装目录与平台注册。GitHub 仓库名暂不变，独立项目是[私有仓库](https://github.com/seuzxh/tztapi-agent)，有权限时可查其 [USAGE.md](https://github.com/seuzxh/tztapi-agent/blob/main/USAGE.md)。没有权限、没有安装或没有子智能体能力时，直接走上面的仓库内流程。
 
 ## 实战记录
 

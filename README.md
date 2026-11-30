@@ -116,7 +116,7 @@ GXQuotes/
     ├── requirements/     # 需求（行情Skill需求.md）
     ├── plans/            # 设计存档（market v2 与路由设计等）
     ├── API/              # 接口文档（接口功能清单 / 中焯官方文档 / 概念板块）
-    └── guide/            # 使用指南（tztapi-agent）
+    └── guide/            # 使用指南（quotes-agent）
 ```
 
 ## 测试
